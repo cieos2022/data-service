@@ -1,0 +1,17 @@
+{
+  "name": "crypto-proxy",
+  "version": "1.0.0",
+  "description": "A lightweight Node.js proxy for CoinGecko API, designed for Power BI dashboards",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "node-cache": "^5.1.2"
+  }
+}
